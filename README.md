@@ -104,4 +104,4 @@ algorithm decides.
 
 ## Team workflow
 
-Each member commits their own modules regularly (see `docs/OS_Project_GroupXX_Contribution_Form.docx`).
+Each member commits their own modules regularly.
